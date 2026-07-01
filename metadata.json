@@ -1,0 +1,6 @@
+{
+  "name": "Hostel Management System",
+  "description": "A comprehensive administrative ERP console for registered students and wardens managing block assignments, billing outstandings, mess attendances, and vacation leaves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
